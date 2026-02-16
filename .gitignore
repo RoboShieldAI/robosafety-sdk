@@ -1,14 +1,67 @@
-# Virtual env
-.venv/
-
-# Python cache
+# ===============================
+# Python cache & compiled files
+# ===============================
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
 
-# Build artifacts
-*.egg-info/
-dist/
+# ===============================
+# Virtual environments
+# ===============================
+.venv/
+venv/
+env/
+ENV/
+
+# ===============================
+# Distribution / packaging
+# ===============================
 build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+pip-wheel-metadata/
 
-# VSCode
+# ===============================
+# Unit test / coverage reports
+# ===============================
+.coverage
+.coverage.*
+.pytest_cache/
+htmlcov/
+coverage.xml
+
+# ===============================
+# Logs
+# ===============================
+*.log
+
+# ===============================
+# OS generated files
+# ===============================
+.DS_Store
+Thumbs.db
+
+# ===============================
+# VS Code / IDE
+# ===============================
 .vscode/
+.idea/
+
+# ===============================
+# Environment variables
+# ===============================
+.env
+.env.*
+
+# ===============================
+# GitHub Actions cache
+# ===============================
+.cache/
+
+# ===============================
+# Temporary files
+# ===============================
+*.tmp
+*.swp
